@@ -9,7 +9,7 @@ It will play audio through Internal speakers or headphones.
 
 The primary audio should be set to Analogue Stereo Output in the Settings Audio dialog. Alternatively, if you want to use the internal microphone, set it to Analogue Stereo Duplex.
 
-Sound recording from internal mike and headset mike is not yet fully interfaced with Linux user side.
+Sound recording from internal mic and headset mike is not yet fully interfaced with Linux user side.
 
 The recorded sound level is very low but this is the sound level as returned in OSX.
 Amplification will be required eg using something like PulseEffects.
@@ -26,8 +26,6 @@ Currently this works with MAX98706, SSM3515 and TAS5764L amplifiers.
 It will NOT work with other amplifiers as each amplifier requires specific programming.
 
 
-Power down/sleep completely unknown and untested.
-At the moment everything is permanently powered on.
 
 
 The Apple speaker setup is 4 speakers as a left tweeter, left woofer, right tweeter and right woofer
@@ -46,7 +44,7 @@ To create a more Apple-like sound requires creating eg an Alsa pseudo device to 
 and apply different digital filters to the tweeter and woofer channels.
 
 
-NOTE. My primary testing kernel is now Ubuntu LTS 24.04 6.8.
+NOTE. My primary testing kernel is Ubuntu LTS 24.04 6.8.(I am currently limited to this kernel version because i get kernel panics with my custom sleep settings on anything newer. Still working on fix)
 
 
 NOTA BENE. As of linux kernel 6.17 the sound kernel source directory has been completely re-organized.
